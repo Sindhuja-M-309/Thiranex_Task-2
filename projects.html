@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Sindhuja M</title>
+<meta name="description" content="Java, Python and machine learning projects by Sindhuja M, including a circuit switching simulator and a rural health referral tool.">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><nav class="wrap" aria-label="Main"><span class="logo">Sindhuja M</span><ul><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current=page>Projects</a></li><li><a href="contact.html">Contact</a></li></ul><button id="theme" type="button">Dark mode</button></nav></header>
+<main id="main" class="wrap">
+<h1>Featured projects</h1><article class="box"><h2>Circuit Switching Simulator</h2><p>A Java 17 Swing app that reserves matching time slots across multi-hop paths, rolls back partial reservations when a call fails, and checks its measured blocking against the Erlang-B formula. Locks, a concurrent map and futures keep simultaneous callers safe.</p><ul class="tags"><li>Java</li><li>Multithreading</li><li>ReentrantLock</li><li>CompletableFuture</li><li>BFS</li></ul><a href="https://github.com/Sindhuja-M-309/Circuit-Switching-Simulator">View Circuit Switching Simulator code</a><div class="demo" role="group" aria-label="Live call blocking demo"><p><strong>Demo: eight lines, random calls</strong></p>
+<div id="slots" aria-hidden="true"></div>
+<label for="load">Offered load: <span id="loadv">5</span> Erlangs</label><input id="load" type="range" min="1" max="14" step="0.5" value="5">
+<p>Calls: <b id="tot">0</b>, blocked: <b id="blk">0</b>, observed: <b id="obs">–</b>, Erlang-B: <b id="thy">–</b></p>
+<button id="pp" type="button">Start</button></div></article><div class="grid"><article class="box"><h2>ASHA-Pulse AI</h2><p>Turns spoken Tamil into clinical English with an LLM, scores triage risk red, yellow or green, and shares referrals by offline QR code or short SMS.</p><ul class="tags"><li>Python</li><li>Flask</li><li>LLM APIs</li></ul><a href="https://github.com/Sindhuja-M-309/Voice-based-Rural-Health-Referral-System">View ASHA-Pulse AI code</a></article><article class="box"><h2>SupplyPulse AI</h2><p>A phone-based prototype that listens to produce taps and inspects photos to estimate spoilage risk, then reroutes the truck and lists the load for nearby processors.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>OpenCV</li><li>SQLite</li></ul><a href="https://github.com/Sindhuja-M-309/SupplyPulse-AI">View SupplyPulse AI code</a></article><article class="box"><h2>Hand Gesture Control</h2><p>Controls play, pause and volume from a webcam with a 6-class CNN: about 97.7% validation accuracy and 18ms per frame on my own dataset.</p><ul class="tags"><li>Python</li><li>CNN</li><li>OpenCV</li></ul><a href="https://github.com/Sindhuja-M-309/Hand-gesture-control-CNN">View Hand Gesture Control code</a></article><article class="box"><h2>Log Analyzer</h2><p>A Java streaming engine that parses and aggregates transaction logs into a file ledger and MySQL, handling 170K+ records in under 250ms.</p><ul class="tags"><li>Java</li><li>JDBC</li><li>MySQL</li></ul><a href="https://github.com/Sindhuja-M-309/Intelligent-log-analyzer">View Log Analyzer code</a></article><article class="box"><h2>E-Commerce Recommender</h2><p>Turns view, cart and purchase events in MySQL into ratings, recommends with collaborative filtering, and falls back to trending items for new users.</p><ul class="tags"><li>Python</li><li>MySQL</li><li>scikit-learn</li></ul><a href="https://github.com/Sindhuja-M-309/Predictive-Ecommerce-Recommendation-Engine">View E-Commerce Recommender code</a></article><article class="box"><h2>Waste Classifier</h2><p>A trained model that detects the type of a waste item to support segregation. Sensor-based sorting is planned as future work.</p><ul class="tags"><li>Python</li><li>Machine Learning</li></ul><a href="https://github.com/Sindhuja-M-309/waste-classifier">View Waste Classifier code</a></article></div>
+</main>
+<footer>Sindhuja M, Chennai, Tamil Nadu</footer>
+</body>
+</html>
